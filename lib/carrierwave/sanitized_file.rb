@@ -319,7 +319,7 @@ module CarrierWave
       name = name.gsub(sanitize_regexp,"_")
       name = "_#{name}" if name =~ /\A\.+\z/
       name = "unnamed" if name.size.zero?
-      return name.mb_chars.to_s
+      return name
     end
 
     def existing_content_type
